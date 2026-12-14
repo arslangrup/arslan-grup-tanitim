@@ -433,3 +433,18 @@ body.sunum .yuzen,body.sunum .karsilama{display:none}
 @media (max-width:480px){.kv-bas{flex-wrap:wrap}.kartvizit img.kv-logo{display:none}}
 body.karsilamali .hero{padding-top:calc(var(--hdr) + 104px)}
 @media (max-width:600px){body.karsilamali .hero{padding-top:calc(var(--hdr) + 120px)}.karsilama div{font-size:13.5px;border-radius:18px}}
+
+/* v3 logolar */
+.hero-kart .lg{width:60px;height:60px;padding:6px;border-radius:14px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.hero-kart .lg img{width:100%;height:100%;max-height:none;object-fit:contain}
+.siteler a{justify-content:flex-start;gap:14px}
+.siteler a b{flex:1;font-weight:700}
+.siteler a svg{flex:none}
+.siteler .sl{width:64px;height:40px;flex:none;display:grid;place-items:center}
+.siteler .sl img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.alt-logolar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:44px}
+.alt-baslik{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--altin-acik);margin-right:10px;font-weight:700}
+.alt-logolar .al{background:#fff;border-radius:14px;height:64px;padding:8px 18px;display:grid;place-items:center}
+.alt .alt-logolar img{height:46px;width:auto;margin:0}
+@media (max-width:600px){.alt-baslik{width:100%}.alt-logolar .al{height:56px;padding:8px 12px}.alt .alt-logolar img{height:38px}}
+.siteler .sl img{max-height:38px;max-width:64px}
