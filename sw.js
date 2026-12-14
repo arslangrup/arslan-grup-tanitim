@@ -1,5 +1,5 @@
 /* Çevrimdışı çalışma: önce önbellek, arka planda güncelle. Sürümü her yayında artırın. */
-const SURUM = 'arslan-grup-v5';
+const SURUM = 'arslan-grup-v6';
 const DOSYALAR = [
   './',
   'index.html',

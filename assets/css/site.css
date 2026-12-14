@@ -457,3 +457,4 @@ body.karsilamali .hero{padding-top:calc(var(--hdr) + 104px)}
 .alt img{height:44px}
 .alt-logolar .al{padding:8px 20px}
 @media (max-width:600px){.logo-link img{height:32px}}
+.siteler a b i{display:block;font-style:normal;font-weight:500;font-size:13px;color:var(--metin-3);margin-top:2px}
