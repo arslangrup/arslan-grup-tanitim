@@ -18,9 +18,19 @@
 
   $('#yil').textContent = new Date().getFullYear();
 
+  /* Firmaya özel karşılama: ...?f=Firma%20Adı */
+  const firma = (new URLSearchParams(location.search).get('f') || '').trim().slice(0, 80);
+  if (firma) {
+    $('#karsilamaAd').textContent = firma;
+    $('#karsilama').hidden = false;
+    document.body.classList.add('karsilamali');
+    $('#karsilamaKapat').addEventListener('click', () => { $('#karsilama').hidden = true; document.body.classList.remove('karsilamali'); });
+    document.title = firma + ' için · ' + document.title;
+  }
+
   /* Üst bar ve aktif bölüm */
   const ustBar = $('#ustBar');
-  const barGuncelle = () => ustBar.classList.toggle('dolu', scrollY > 40);
+  const barGuncelle = () => ustBar.classList.toggle('dolu', scrollY > innerHeight * 0.6 || document.body.classList.contains('menu-acik'));
   barGuncelle();
   addEventListener('scroll', barGuncelle, { passive: true });
 
@@ -37,11 +47,13 @@
   /* Mobil menü */
   const menu = $('#menu');
   const menuAc = $('#menuAc');
-  const menuKapat = () => { menu.classList.remove('acik'); menuAc.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
+  const menuKapat = () => { menu.classList.remove('acik'); document.body.classList.remove('menu-acik'); barGuncelle(); menuAc.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
   menuAc.addEventListener('click', () => {
     const acik = menu.classList.toggle('acik');
     menuAc.setAttribute('aria-expanded', String(acik));
     document.body.style.overflow = acik ? 'hidden' : '';
+    document.body.classList.toggle('menu-acik', acik);
+    barGuncelle();
   });
   menuLinkleri.forEach(a => a.addEventListener('click', menuKapat));
   addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('acik')) { menuKapat(); menuAc.focus(); } });
@@ -74,23 +86,6 @@
     if (g.isIntersecting) { say(g.target); sg.unobserve(g.target); }
   }), { threshold: 0.6 });
   sayaclar.forEach(s => sg.observe(s));
-
-  /* Grup şirketleri dizini */
-  const satirAc = (satir, ac) => {
-    satir.classList.toggle('acik', ac);
-    $('.dizin-bas', satir).setAttribute('aria-expanded', String(ac));
-  };
-  $$('.dizin-satir').forEach(satir => {
-    $('.dizin-bas', satir).addEventListener('click', () => {
-      const acilacak = !satir.classList.contains('acik');
-      $$('.dizin-satir').forEach(s => satirAc(s, false));
-      satirAc(satir, acilacak);
-    });
-  });
-  $$('.hero-serit a[data-ac]').forEach(a => a.addEventListener('click', () => {
-    const hedef = $('#s-' + a.dataset.ac);
-    $$('.dizin-satir').forEach(s => satirAc(s, s === hedef));
-  }));
 
   /* OSGB sekmeleri (klavye: ok tuşları) */
   const sekmeler = $$('[role="tab"]');
@@ -202,13 +197,6 @@
   $$('input[name="sinif"]').forEach(r => r.addEventListener('change', hesapla));
   hesapla();
 
-  /* Sektör şeridi */
-  const sektorler = $$('#sektorListe li').map(li => li.textContent);
-  const yarim = Math.ceil(sektorler.length / 2);
-  const serit = (el, liste) => { el.innerHTML = [...liste, ...liste].map(s => '<span>' + kacir(s) + '</span>').join(''); };
-  serit($('#akis1'), sektorler.slice(0, yarim));
-  serit($('#akis2'), sektorler.slice(yarim));
-
   /* Teklif paneli */
   const dlg = $('#teklifDlg');
   const form = $('#teklifForm');
@@ -218,6 +206,7 @@
       const ad = hesapla.son.sinif;
       form.sinif.value = ad.charAt(0).toLocaleUpperCase('tr') + ad.slice(1);
     }
+    if (firma && !form.firma.value) form.firma.value = firma;
     if (typeof dlg.showModal === 'function') dlg.showModal(); else location.href = '#iletisim';
     setTimeout(() => form.firma.focus(), 50);
   };

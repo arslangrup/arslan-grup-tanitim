@@ -4,6 +4,8 @@
 
 Yayın adresi (GitHub Pages): https://arslangrup.github.io/arslan-grup-tanitim/
 
+Firmaya özel bağlantı: adresin sonuna `?f=Firma%20Adı` eklenirse sayfanın üstünde "Bu tanıtım Firma Adı için hazırlanmıştır" yazar ve teklif formunda firma adı hazır gelir.
+
 ## Neler var
 - Grup şirketleri, bakanlık yetkileri, OSGB hizmetleri
 - Aranabilir, filtrelenebilir eğitim kataloğu
@@ -15,7 +17,7 @@ Yayın adresi (GitHub Pages): https://arslangrup.github.io/arslan-grup-tanitim/
 ## İçerik kuralları
 - Fiyat yazılmaz; fiyat teklifte verilir.
 - Rakam, referans, yetki yalnızca Emre Arslan'ın verdiği ya da onayladığı bilgiyle yazılır. Kaynak: İSG Eğitim ve Hizmet Kataloğu 2027.
-- Renkler yalnızca siyah, beyaz ve gri tonları; logolar özgün renkleriyle beyaz zemin üzerinde.
+- Renkler: Arslan Grup logosundaki lacivert, sıcak fildişi zemin, altın vurgu. Logolar özgün renkleriyle beyaz zemin üzerinde.
 
 ## Yapı
 Derleme adımı yok: düz HTML, CSS ve JavaScript.
