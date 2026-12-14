@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Arslan;Emre;;;
+FN:Emre Arslan
+ORG:Arslan Grup A.Ş.
+TITLE:Genel Müdür
+TEL;TYPE=CELL:+905521145007
+TEL;TYPE=WORK,VOICE:+902245445440
+EMAIL;TYPE=WORK:teklif@arslangrup.com.tr
+URL:https://arslangrup.com.tr
+ADR;TYPE=WORK:;;Akpınar Mah. Şehit Mümin Mutlu Sk. Osman Sezer İş Merkezi No: 2/11;Osmangazi;Bursa;;Türkiye
+END:VCARD

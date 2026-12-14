@@ -1,0 +1,21 @@
+{
+  "name": "Arslan Grup A.Ş. · İSG",
+  "short_name": "Arslan Grup",
+  "description": "İş sağlığı ve güvenliğinde tek çözüm ortağınız: İncir OSGB, Arslan Akademi İlk Yardım ve Mesleki Eğitim Merkezi.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Eğitim kataloğu", "url": "./#egitimler" },
+    { "name": "Yükümlülük hesaplayıcı", "url": "./#hesapla" },
+    { "name": "İletişim", "url": "./#iletisim" }
+  ]
+}
