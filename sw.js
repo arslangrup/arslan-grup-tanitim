@@ -1,5 +1,5 @@
 /* Çevrimdışı çalışma: önce önbellek, arka planda güncelle. Sürümü her yayında artırın. */
-const SURUM = 'arslan-grup-v4';
+const SURUM = 'arslan-grup-v5';
 const DOSYALAR = [
   './',
   'index.html',
@@ -20,19 +20,18 @@ const DOSYALAR = [
   "assets/fonts/manrope-latin-ext-500-normal.woff2",
   "assets/fonts/manrope-latin-ext-600-normal.woff2",
   "assets/fonts/manrope-latin-ext-700-normal.woff2",
-  "assets/img/amblem-ilk-yardim.webp",
   "assets/img/amblem-incir.webp",
-  "assets/img/amblem-mesleki.webp",
   "assets/img/apple-touch-icon.png",
-  "assets/img/arslan-akademi-ilk-yardim.webp",
-  "assets/img/arslan-akademi-mesleki.webp",
   "assets/img/arslan-grup-beyaz.webp",
   "assets/img/arslan-grup.webp",
   "assets/img/favicon-64.png",
   "assets/img/icon-192.png",
   "assets/img/icon-512.png",
   "assets/img/icon-maskable-512.png",
-  "assets/img/incir-osgb.webp",
+  "assets/img/incir-osgb-yatay.webp",
+  "assets/img/arslan-akademi-yatay.webp",
+  "assets/img/amblem-akademi.webp",
+  "assets/img/amblem-grup.webp",
   "assets/img/isaret-beyaz.png",
   "assets/img/paylasim.jpg",
   "assets/js/app.js",

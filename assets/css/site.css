@@ -448,3 +448,12 @@ body.karsilamali .hero{padding-top:calc(var(--hdr) + 104px)}
 .alt .alt-logolar img{height:46px;width:auto;margin:0}
 @media (max-width:600px){.alt-baslik{width:100%}.alt-logolar .al{height:56px;padding:8px 12px}.alt .alt-logolar img{height:38px}}
 .siteler .sl img{max-height:38px;max-width:64px}
+
+/* v5 yeni logolar */
+.logo-link img{height:40px}
+.hero-isaret{width:min(44vw,560px);opacity:.06}
+.sirket-ust img{max-height:96px;max-width:88%}
+.kartvizit img.kv-logo{height:36px}
+.alt img{height:44px}
+.alt-logolar .al{padding:8px 20px}
+@media (max-width:600px){.logo-link img{height:32px}}
